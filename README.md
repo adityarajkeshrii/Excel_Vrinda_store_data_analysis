@@ -43,9 +43,12 @@ Finally, the dashboard was created by inserting and customizing the pivot charts
 
 OVERALL INSIGHTS:
 
-1.Womens are placing more orders than Mens (~65%)							
-2. Maharasthra ,Karnataka And UP are the top 3 states (~35%)							
+1.Womens are placing more orders than Mens (~65%)
+
+2. Maharasthra ,Karnataka And UP are the top 3 states (~35%)						
+
 3. Amazon,Flipkart and Myntra channels are contributing most of the sales (~80%)							
+
 4. Adult age group (30-49yrs) is contributing the most (~50%)		
 
 
